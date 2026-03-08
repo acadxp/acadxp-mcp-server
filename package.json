@@ -1,0 +1,36 @@
+{
+  "name": "@acadxp/acadxp-mcp-server",
+  "version": "0.0.0-alpha.1",
+  "description": "AcadXP MCP Server",
+  "main": "./build/index.js",
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "start": "node build/index.js",
+    "release": "release-it"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/acadxp/acadxp-mcp-server.git"
+  },
+  "keywords": [
+    "acadxp",
+    "mcp",
+    "server"
+  ],
+  "author": {
+    "url": "https://github.com/DripCode-Studio",
+    "name": "DripCode-Studio"
+  },
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/acadxp/acadxp-mcp-server/issues"
+  },
+  "homepage": "https://github.com/acadxp/acadxp-mcp-server#readme",
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "release-it": "^19.2.4",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
